@@ -1,0 +1,125 @@
+Invoice No,Date,Product,SKU,Qty,Unit Price,Sales Rep,Region
+N-1000,04/09/2026,ergonomic mouse,MS-202,6,$24.50,Ben Carter,north
+N-1001,14/09/2026,27in  Monitor,MN-303,6,$219.00,Anna Lee,NORTH
+N-1002,05/09/2026,HD Webcam,WC-707,1,$59.00,Ben Carter,north
+N-1003,11/11/2026,Wireless  Keyboard,KB-101,2,$39.90,Dev Patel,north
+N-1004,15/11/2026,Office Chair,CH-808,3,$189.00,Ben Carter,NORTH
+N-1005,14/10/2026,HD WEBCAM,WC-707,3,$59.00,Ben Carter,North 
+N-1006,12/09/2026,Ergonomic Mouse,MS-202,4,$24.50,Chloe Diaz,North 
+N-1007,06/09/2026,  Laptop Stand ,LP-505,6,$32.00,Emma Novak,north
+N-1008,11/09/2026,hd webcam,WC-707,5,$59.00,Emma Novak,North 
+N-1009,30/11/2026,USB-C Hub,HD-404,1,$45.00,Ben Carter,North 
+N-1010,30/09/2026,  Ergonomic Mouse ,MS-202,1,$24.50,Chloe Diaz,North 
+N-1011,21/09/2026,noise-cancel headset,HS-606,3,$129.00,Ben Carter,NORTH
+N-1012,29/11/2026,Laptop Stand,LP-505,6,$32.00,Emma Novak,NORTH
+N-1013,08/11/2026,27IN MONITOR,MN-303,6,$219.00,Ben Carter,North 
+N-1014,05/10/2026,HD  Webcam,WC-707,6,$59.00,Ben Carter,NORTH
+N-1015,08/09/2026,Noise-Cancel Headset,HS-606,2,$129.00,Chloe Diaz,North 
+N-1016,09/09/2026,Laptop  Stand,LP-505,2,$32.00,Chloe Diaz,north
+N-1017,21/10/2026,  Office Chair ,CH-808,6,$189.00,Ben Carter,North 
+N-1018,02/10/2026,27in  Monitor,MN-303,6,$219.00,Emma Novak,North 
+N-1019,14/11/2026,hd webcam,WC-707,4,$59.00,Ben Carter,north
+N-1020,12/09/2026,Office Chair,CH-808,1,$189.00,Ben Carter,NORTH
+N-1021,27/11/2026,27in  Monitor,MN-303,4,$219.00,Anna Lee,North 
+N-1022,16/11/2026,HD  Webcam,WC-707,4,$59.00,Chloe Diaz,NORTH
+N-1023,27/11/2026,Wireless Keyboard,KB-101,6,$39.90,Emma Novak,North 
+N-1024,15/09/2026,  Noise-Cancel Headset ,HS-606,3,$129.00,Ben Carter,North 
+N-1025,04/10/2026,WIRELESS KEYBOARD,KB-101,5,$39.90,Emma Novak,north
+N-1026,21/11/2026,Laptop  Stand,LP-505,5,$32.00,Ben Carter,north
+N-1027,21/09/2026,Noise-Cancel  Headset,HS-606,5,$129.00,Anna Lee,NORTH
+N-1028,02/11/2026,Noise-Cancel Headset,HS-606,1,$129.00,Chloe Diaz,North 
+N-1029,08/09/2026,USB-C  Hub,HD-404,2,$45.00,Anna Lee,north
+N-1030,09/09/2026,OFFICE CHAIR,CH-808,5,$189.00,Ben Carter,NORTH
+N-1031,10/11/2026,office chair,CH-808,2,$189.00,Emma Novak,NORTH
+N-1032,28/09/2026,HD WEBCAM,WC-707,5,$59.00,Chloe Diaz,North 
+N-1033,27/10/2026,  Noise-Cancel Headset ,HS-606,5,$129.00,Anna Lee,north
+N-1034,09/09/2026,USB-C Hub,HD-404,3,$45.00,Emma Novak,NORTH
+N-1035,15/11/2026,USB-C Hub,HD-404,2,$45.00,Anna Lee,NORTH
+N-1036,30/09/2026,Wireless Keyboard,KB-101,1,$39.90,Chloe Diaz,north
+N-1037,06/10/2026,  USB-C Hub ,HD-404,6,$45.00,Ben Carter,NORTH
+N-1038,13/11/2026,  27in Monitor ,MN-303,5,$219.00,Ben Carter,North 
+N-1039,25/09/2026,HD Webcam,WC-707,1,$59.00,Dev Patel,North 
+N-1040,23/10/2026,HD Webcam,WC-707,4,$59.00,Anna Lee,north
+N-1041,14/10/2026,HD WEBCAM,WC-707,1,$59.00,Ben Carter,north
+N-1042,18/09/2026,OFFICE CHAIR,CH-808,4,$189.00,Chloe Diaz,North 
+N-1043,10/09/2026,USB-C  Hub,HD-404,4,$45.00,Anna Lee,north
+N-1044,12/09/2026,WIRELESS KEYBOARD,KB-101,2,$39.90,Dev Patel,North 
+N-1045,28/09/2026,Office Chair,CH-808,4,$189.00,Ben Carter,North 
+N-1046,20/10/2026,  Wireless Keyboard ,KB-101,3,$39.90,Chloe Diaz,North 
+N-1047,20/09/2026,office chair,CH-808,2,$189.00,Ben Carter,north
+N-1048,11/10/2026,Wireless Keyboard,KB-101,1,$39.90,Emma Novak,North 
+N-1049,08/09/2026,27in Monitor,MN-303,5,$219.00,Ben Carter,north
+N-1050,26/11/2026,  Ergonomic Mouse ,MS-202,2,$24.50,Anna Lee,NORTH
+N-1051,14/11/2026,USB-C Hub,HD-404,5,$45.00,Emma Novak,north
+N-1052,24/11/2026,HD  Webcam,WC-707,5,$59.00,Emma Novak,North 
+N-1053,27/09/2026,laptop stand,LP-505,6,$32.00,Ben Carter,North 
+N-1054,17/09/2026,hd webcam,WC-707,6,$59.00,Dev Patel,North 
+N-1055,02/09/2026,Ergonomic  Mouse,MS-202,4,$24.50,Emma Novak,north
+N-1056,08/11/2026,Ergonomic  Mouse,MS-202,2,$24.50,Chloe Diaz,north
+N-1057,09/09/2026,noise-cancel headset,HS-606,2,$129.00,Chloe Diaz,north
+N-1058,09/11/2026,office chair,CH-808,6,$189.00,Emma Novak,NORTH
+N-1059,25/11/2026,wireless keyboard,KB-101,5,$39.90,Anna Lee,north
+N-1060,15/09/2026,Laptop  Stand,LP-505,1,$32.00,Ben Carter,North 
+N-1061,17/11/2026,laptop stand,LP-505,2,$32.00,Ben Carter,NORTH
+N-1062,04/11/2026,laptop stand,LP-505,4,$32.00,Anna Lee,north
+N-1063,06/10/2026,HD Webcam,WC-707,1,$59.00,Chloe Diaz,north
+N-1064,21/09/2026,  Laptop Stand ,LP-505,6,$32.00,Emma Novak,NORTH
+N-1065,11/11/2026,HD Webcam,WC-707,1,$59.00,Anna Lee,NORTH
+N-1066,09/11/2026,27in monitor,MN-303,1,$219.00,Emma Novak,NORTH
+N-1067,26/10/2026,27in Monitor,MN-303,2,$219.00,Chloe Diaz,North 
+N-1068,16/10/2026,WIRELESS KEYBOARD,KB-101,2,$39.90,Anna Lee,North 
+N-1069,19/11/2026,HD WEBCAM,WC-707,6,$59.00,Ben Carter,north
+N-1070,23/10/2026,27IN MONITOR,MN-303,1,$219.00,Chloe Diaz,North 
+N-1071,05/10/2026,USB-C Hub,HD-404,2,$45.00,Dev Patel,north
+N-1072,29/09/2026,  Office Chair ,CH-808,2,$189.00,Chloe Diaz,North 
+N-1073,29/09/2026,USB-C HUB,HD-404,1,$45.00,Dev Patel,North 
+N-1074,09/09/2026,laptop stand,LP-505,3,$32.00,Emma Novak,North 
+N-1075,04/09/2026,noise-cancel headset,HS-606,1,$129.00,Ben Carter,NORTH
+N-1076,05/09/2026,Laptop  Stand,LP-505,1,$32.00,Dev Patel,North 
+N-1077,26/10/2026,Noise-Cancel  Headset,HS-606,5,$129.00,Anna Lee,North 
+N-1078,03/10/2026,  USB-C Hub ,HD-404,1,$45.00,Anna Lee,NORTH
+N-1079,17/10/2026,USB-C Hub,HD-404,4,$45.00,Chloe Diaz,NORTH
+N-1080,24/11/2026,noise-cancel headset,HS-606,1,$129.00,Emma Novak,North 
+N-1081,12/10/2026,hd webcam,WC-707,4,$59.00,Emma Novak,north
+N-1082,24/10/2026,  USB-C Hub ,HD-404,6,$45.00,Ben Carter,NORTH
+N-1083,22/10/2026,Laptop Stand,LP-505,5,$32.00,Chloe Diaz,North 
+N-1084,26/10/2026,USB-C  Hub,HD-404,5,$45.00,Chloe Diaz,North 
+N-1085,27/10/2026,OFFICE CHAIR,CH-808,6,$189.00,Emma Novak,North 
+N-1086,24/11/2026,27in monitor,MN-303,1,$219.00,Emma Novak,NORTH
+N-1087,12/09/2026,noise-cancel headset,HS-606,2,$129.00,Ben Carter,north
+N-1088,04/09/2026,27IN MONITOR,MN-303,1,$219.00,Dev Patel,NORTH
+N-1089,29/10/2026,Ergonomic  Mouse,MS-202,4,$24.50,Ben Carter,NORTH
+N-1090,03/11/2026,HD WEBCAM,WC-707,4,$59.00,Ben Carter,NORTH
+N-1091,14/09/2026,WIRELESS KEYBOARD,KB-101,4,$39.90,Ben Carter,NORTH
+N-1092,07/09/2026,OFFICE CHAIR,CH-808,5,$189.00,Anna Lee,North 
+N-1093,30/10/2026,27in  Monitor,MN-303,6,$219.00,Emma Novak,NORTH
+N-1094,27/10/2026,Noise-Cancel  Headset,HS-606,5,$129.00,Dev Patel,NORTH
+N-1095,21/09/2026,  Office Chair ,CH-808,6,$189.00,Dev Patel,North 
+N-1096,21/11/2026,USB-C  Hub,HD-404,3,$45.00,Dev Patel,NORTH
+N-1097,06/10/2026,USB-C Hub,HD-404,4,$45.00,Chloe Diaz,north
+N-1098,13/10/2026,Laptop  Stand,LP-505,3,$32.00,Anna Lee,north
+N-1099,30/09/2026,27IN MONITOR,MN-303,4,$219.00,Ben Carter,north
+N-1100,23/10/2026,HD  Webcam,WC-707,3,$59.00,Dev Patel,North 
+N-1101,27/09/2026,  Wireless Keyboard ,KB-101,4,$39.90,Emma Novak,NORTH
+N-1102,13/11/2026,  Wireless Keyboard ,KB-101,4,$39.90,Anna Lee,North 
+N-1103,20/10/2026,Laptop  Stand,LP-505,4,$32.00,Emma Novak,NORTH
+N-1104,02/11/2026,usb-c hub,HD-404,2,$45.00,Dev Patel,North 
+N-1105,20/10/2026,  Wireless Keyboard ,KB-101,3,$39.90,Ben Carter,North 
+N-1106,19/11/2026,27in Monitor,MN-303,5,$219.00,Dev Patel,NORTH
+N-1107,11/09/2026,  Wireless Keyboard ,KB-101,6,$39.90,Ben Carter,North 
+N-1108,07/09/2026,  27in Monitor ,MN-303,3,$219.00,Chloe Diaz,north
+N-1109,12/10/2026,  Office Chair ,CH-808,3,$189.00,Chloe Diaz,North 
+N-1110,11/09/2026,Laptop Stand,LP-505,4,$32.00,Emma Novak,north
+N-1111,29/09/2026,Noise-Cancel Headset,HS-606,6,$129.00,Anna Lee,north
+N-1112,26/09/2026,USB-C  Hub,HD-404,1,$45.00,Ben Carter,north
+N-1113,31/10/2026,27in Monitor,MN-303,6,$219.00,Emma Novak,north
+N-1114,29/11/2026,office chair,CH-808,3,$189.00,Ben Carter,NORTH
+N-1115,21/09/2026,Ergonomic Mouse,MS-202,3,$24.50,Emma Novak,north
+N-1116,13/11/2026,  Laptop Stand ,LP-505,6,$32.00,Dev Patel,NORTH
+N-1117,10/09/2026,USB-C HUB,HD-404,5,$45.00,Anna Lee,NORTH
+N-1118,27/11/2026,Laptop Stand,LP-505,5,$32.00,Emma Novak,north
+N-1119,08/11/2026,noise-cancel headset,HS-606,4,$129.00,Anna Lee,NORTH
+N-1005,14/10/2026,HD WEBCAM,WC-707,3,$59.00,Ben Carter,North 
+N-1017,21/10/2026,  Office Chair ,CH-808,6,$189.00,Ben Carter,North 
+N-1033,27/10/2026,  Noise-Cancel Headset ,HS-606,5,$129.00,Anna Lee,north
+N-1120,31/02/2026,Wireless Keyboard,KB-101,2,$39.90,Anna Lee,north

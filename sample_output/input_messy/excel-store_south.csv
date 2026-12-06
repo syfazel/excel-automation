@@ -1,0 +1,111 @@
+invoice_id;invoice_date;item;sku;quantity;price;seller;region
+S-5000;2026-09-02;Noise-Cancel Headset;hs-606;4;129,00 USD;Dev Patel;south
+S-5001;2026-11-21;NOISE-CANCEL HEADSET;hs-606;4;129,00 USD;Dev Patel;south
+S-5002;2026-11-06;27in  Monitor;mn-303;3;219,00 USD;Emma Novak;south
+S-5003;2026-10-30;office chair;ch-808;5;189,00 USD;Chloe Diaz;south
+S-5004;2026-09-12;USB-C HUB;hd-404;4;45,00 USD;Dev Patel;south
+S-5005;2026-10-14;hd webcam;wc-707;;59,00 USD;Ben Carter;south
+S-5006;2026-09-28;office chair;ch-808;3;189,00 USD;Chloe Diaz;south
+S-5007;2026-11-11;LAPTOP STAND;lp-505;;32,00 USD;Anna Lee;south
+S-5008;2026-10-23;  USB-C Hub ;hd-404;2;45,00 USD;Dev Patel;south
+S-5009;2026-09-03;  Office Chair ;ch-808;2;189,00 USD;Ben Carter;south
+S-5010;2026-11-24;Laptop  Stand;lp-505;4;32,00 USD;Emma Novak;south
+S-5011;2026-10-25;noise-cancel headset;hs-606;5;129,00 USD;Chloe Diaz;south
+S-5012;2026-10-05;Office Chair;ch-808;2;189,00 USD;Ben Carter;south
+S-5013;2026-09-16;NOISE-CANCEL HEADSET;hs-606;2;129,00 USD;Ben Carter;south
+S-5014;2026-10-06;Office  Chair;ch-808;5;189,00 USD;Chloe Diaz;south
+S-5015;2026-09-25;ERGONOMIC MOUSE;ms-202;3;24,50 USD;Chloe Diaz;south
+S-5016;2026-11-30;Wireless Keyboard;kb-101;3;39,90 USD;Anna Lee;south
+S-5017;2026-11-29;Laptop Stand;lp-505;4;32,00 USD;Anna Lee;south
+S-5018;2026-10-31;LAPTOP STAND;lp-505;3;32,00 USD;Anna Lee;south
+S-5019;2026-11-01;  Laptop Stand ;lp-505;1;32,00 USD;Dev Patel;south
+S-5020;2026-11-13;ERGONOMIC MOUSE;ms-202;1;24,50 USD;Ben Carter;south
+S-5021;2026-09-11;Laptop  Stand;lp-505;1;32,00 USD;Dev Patel;south
+S-5022;2026-11-06;usb-c hub;hd-404;4;45,00 USD;Emma Novak;south
+S-5023;2026-10-10;HD  Webcam;wc-707;1;59,00 USD;Anna Lee;south
+S-5024;2026-11-20;USB-C HUB;hd-404;1;45,00 USD;Ben Carter;south
+S-5025;2026-11-10;  27in Monitor ;mn-303;1;219,00 USD;Dev Patel;south
+S-5026;2026-10-08;office chair;ch-808;3;189,00 USD;Dev Patel;south
+S-5027;2026-11-27;Ergonomic  Mouse;ms-202;3;24,50 USD;Ben Carter;south
+S-5028;2026-09-15;hd webcam;wc-707;2;59,00 USD;Ben Carter;south
+S-5029;2026-09-08;Ergonomic  Mouse;ms-202;3;24,50 USD;Emma Novak;south
+S-5030;2026-10-27;  Laptop Stand ;lp-505;3;32,00 USD;Chloe Diaz;south
+S-5031;2026-10-27;  Office Chair ;ch-808;1;189,00 USD;Chloe Diaz;south
+S-5032;2026-09-04;Laptop  Stand;lp-505;5;32,00 USD;Anna Lee;south
+S-5033;2026-11-13;  Laptop Stand ;lp-505;2;32,00 USD;Emma Novak;south
+S-5034;2026-10-06;  Office Chair ;ch-808;5;189,00 USD;Dev Patel;south
+S-5035;2026-10-31;ergonomic mouse;ms-202;3;24,50 USD;Anna Lee;south
+S-5036;2026-10-13;27in monitor;mn-303;4;219,00 USD;Dev Patel;south
+S-5037;2026-10-29;wireless keyboard;kb-101;3;39,90 USD;Anna Lee;south
+S-5038;2026-11-05;HD  Webcam;wc-707;1;59,00 USD;Dev Patel;south
+S-5039;2026-09-07;HD  Webcam;wc-707;3;59,00 USD;Dev Patel;south
+S-5040;2026-09-07;OFFICE CHAIR;ch-808;5;189,00 USD;Chloe Diaz;south
+S-5041;2026-11-29;Office  Chair;ch-808;1;189,00 USD;Ben Carter;south
+S-5042;2026-10-10;  27in Monitor ;mn-303;5;219,00 USD;Anna Lee;south
+S-5043;2026-09-15;USB-C HUB;hd-404;1;45,00 USD;Dev Patel;south
+S-5044;2026-11-05;  Laptop Stand ;lp-505;4;32,00 USD;Dev Patel;south
+S-5045;2026-10-29;USB-C HUB;hd-404;4;45,00 USD;Emma Novak;south
+S-5046;2026-09-09;27in monitor;mn-303;4;219,00 USD;Emma Novak;south
+S-5047;2026-09-01;Laptop  Stand;lp-505;3;32,00 USD;Emma Novak;south
+S-5048;2026-09-20;office chair;ch-808;4;189,00 USD;Chloe Diaz;south
+S-5049;2026-10-29;HD WEBCAM;wc-707;2;59,00 USD;Emma Novak;south
+S-5050;2026-09-30;HD Webcam;wc-707;4;59,00 USD;Chloe Diaz;south
+S-5051;2026-11-30;  Office Chair ;ch-808;4;189,00 USD;Ben Carter;south
+S-5052;2026-09-05;office chair;ch-808;5;189,00 USD;Anna Lee;south
+S-5053;2026-09-13;Office Chair;ch-808;4;189,00 USD;Ben Carter;south
+S-5054;2026-11-23;  HD Webcam ;wc-707;1;59,00 USD;Chloe Diaz;south
+S-5055;2026-11-19;noise-cancel headset;hs-606;1;129,00 USD;Emma Novak;south
+S-5056;2026-10-11;HD  Webcam;wc-707;4;59,00 USD;Anna Lee;south
+S-5057;2026-10-01;ERGONOMIC MOUSE;ms-202;3;24,50 USD;Anna Lee;south
+S-5058;2026-09-13;  HD Webcam ;wc-707;1;59,00 USD;Ben Carter;south
+S-5059;2026-09-04;laptop stand;lp-505;1;32,00 USD;Chloe Diaz;south
+S-5060;2026-10-26;  Noise-Cancel Headset ;hs-606;5;129,00 USD;Emma Novak;south
+S-5061;2026-09-22;  27in Monitor ;mn-303;5;219,00 USD;Emma Novak;south
+S-5062;2026-11-03;USB-C HUB;hd-404;2;45,00 USD;Dev Patel;south
+S-5063;2026-10-29;  Laptop Stand ;lp-505;1;32,00 USD;Chloe Diaz;south
+S-5064;2026-09-10;27in  Monitor;mn-303;3;219,00 USD;Chloe Diaz;south
+S-5065;2026-11-28;HD WEBCAM;wc-707;3;59,00 USD;Dev Patel;south
+S-5066;2026-09-14;office chair;ch-808;5;189,00 USD;Emma Novak;south
+S-5067;2026-11-29;laptop stand;lp-505;4;32,00 USD;Anna Lee;south
+S-5068;2026-11-17;WIRELESS KEYBOARD;kb-101;3;39,90 USD;Emma Novak;south
+S-5069;2026-09-29;noise-cancel headset;hs-606;5;129,00 USD;Ben Carter;south
+S-5070;2026-11-20;  Ergonomic Mouse ;ms-202;3;24,50 USD;Anna Lee;south
+S-5071;2026-09-17;noise-cancel headset;hs-606;3;129,00 USD;Dev Patel;south
+S-5072;2026-09-26;27in monitor;mn-303;5;219,00 USD;Emma Novak;south
+S-5073;2026-09-22;laptop stand;lp-505;4;32,00 USD;Chloe Diaz;south
+S-5074;2026-10-30;ERGONOMIC MOUSE;ms-202;2;24,50 USD;Dev Patel;south
+S-5075;2026-09-12;noise-cancel headset;hs-606;1;129,00 USD;Emma Novak;south
+S-5076;2026-10-29;Ergonomic  Mouse;ms-202;3;24,50 USD;Dev Patel;south
+S-5077;2026-09-14;Noise-Cancel Headset;hs-606;4;129,00 USD;Emma Novak;south
+S-5078;2026-11-18;  Noise-Cancel Headset ;hs-606;1;129,00 USD;Chloe Diaz;south
+S-5079;2026-09-15;hd webcam;wc-707;1;59,00 USD;Dev Patel;south
+S-5080;2026-09-13;ERGONOMIC MOUSE;ms-202;5;24,50 USD;Dev Patel;south
+S-5081;2026-10-18;  Office Chair ;ch-808;5;189,00 USD;Emma Novak;south
+S-5082;2026-10-24;27in  Monitor;mn-303;4;219,00 USD;Dev Patel;south
+S-5083;2026-09-05;  Laptop Stand ;lp-505;2;32,00 USD;Dev Patel;south
+S-5084;2026-10-17;USB-C  Hub;hd-404;3;45,00 USD;Chloe Diaz;south
+S-5085;2026-10-21;  Wireless Keyboard ;kb-101;1;39,90 USD;Anna Lee;south
+S-5086;2026-11-22;USB-C Hub;hd-404;1;45,00 USD;Chloe Diaz;south
+S-5087;2026-09-17;USB-C Hub;hd-404;2;45,00 USD;Emma Novak;south
+S-5088;2026-11-15;usb-c hub;hd-404;2;45,00 USD;Ben Carter;south
+S-5089;2026-10-06;WIRELESS KEYBOARD;kb-101;2;39,90 USD;Emma Novak;south
+S-5090;2026-09-23;LAPTOP STAND;lp-505;1;32,00 USD;Anna Lee;south
+S-5091;2026-10-01;NOISE-CANCEL HEADSET;hs-606;1;129,00 USD;Chloe Diaz;south
+S-5092;2026-09-17;Wireless Keyboard;kb-101;5;39,90 USD;Anna Lee;south
+S-5093;2026-10-28;Office  Chair;ch-808;5;189,00 USD;Anna Lee;south
+S-5094;2026-11-04;Office Chair;ch-808;5;189,00 USD;Emma Novak;south
+S-5095;2026-10-29;Laptop Stand;lp-505;1;32,00 USD;Dev Patel;south
+S-5096;2026-10-25;  HD Webcam ;wc-707;4;59,00 USD;Anna Lee;south
+S-5097;2026-10-12;ERGONOMIC MOUSE;ms-202;1;24,50 USD;Chloe Diaz;south
+S-5098;2026-10-19;noise-cancel headset;hs-606;5;129,00 USD;Dev Patel;south
+S-5099;2026-09-13;HD  Webcam;wc-707;1;59,00 USD;Ben Carter;south
+S-5100;2026-10-28;hd webcam;wc-707;4;59,00 USD;Dev Patel;south
+S-5101;2026-10-24;  HD Webcam ;wc-707;3;59,00 USD;Chloe Diaz;south
+S-5102;2026-10-18;Laptop Stand;lp-505;4;32,00 USD;Anna Lee;south
+S-5103;2026-09-12;ERGONOMIC MOUSE;ms-202;3;24,50 USD;Emma Novak;south
+S-5104;2026-11-15;wireless keyboard;kb-101;5;39,90 USD;Anna Lee;south
+S-5105;2026-10-16;HD Webcam;wc-707;4;59,00 USD;Chloe Diaz;south
+S-5106;2026-10-16;LAPTOP STAND;lp-505;5;32,00 USD;Ben Carter;south
+S-5107;2026-09-29;Office  Chair;ch-808;3;189,00 USD;Chloe Diaz;south
+S-5108;2026-10-06;Ergonomic  Mouse;ms-202;4;24,50 USD;Emma Novak;south
+S-5109;2026-11-17;Wireless Keyboard;kb-101;3;39,90 USD;Ben Carter;south
